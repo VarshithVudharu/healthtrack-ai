@@ -1,0 +1,13 @@
+version: 1.0
+runtime: nodejs20
+
+build:
+  commands:
+    build:
+      - npm ci
+      - npm run build
+
+run:
+  command: npx serve dist -s -l 8080
+  network:
+    port: 8080
